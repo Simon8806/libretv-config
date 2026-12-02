@@ -1,5 +1,5 @@
 {
-  "name": "LibreTV 自动源列表（2026-12-01 08:00 UTC 实测）",
+  "name": "LibreTV 自动源列表（2026-12-02 14:41 UTC 实测）",
   "version": 3,
   "sources": [
     {
@@ -78,11 +78,6 @@
       "isAdult": false
     },
     {
-      "name": "豪华",
-      "url": "https://haohuazy.com/api.php/provide/vod/",
-      "isAdult": false
-    },
-    {
       "name": "速播",
       "url": "https://subocj.com/api.php/provide/vod/",
       "isAdult": false
@@ -101,11 +96,6 @@
       "name": "魔都",
       "url": "https://www.mdzyapi.com/api.php/provide/vod/",
       "isAdult": false
-    },
-    {
-      "name": "杏吧",
-      "url": "https://json.xingba222.com/api.php/provide/vod",
-      "isAdult": true
     },
     {
       "name": "辣椒",
