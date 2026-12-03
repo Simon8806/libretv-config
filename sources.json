@@ -1,5 +1,5 @@
 {
-  "name": "LibreTV 自动源列表（2026-12-02 14:41 UTC 实测）",
+  "name": "LibreTV 自动源列表（2026-12-03 19:08 UTC 实测）",
   "version": 3,
   "sources": [
     {
@@ -68,13 +68,13 @@
       "isAdult": false
     },
     {
-      "name": "艾旦",
-      "url": "https://lovedan.net/api.php/provide/vod",
+      "name": "虎牙",
+      "url": "https://huyazy.net/api.php/provide/vod/",
       "isAdult": false
     },
     {
-      "name": "虎牙",
-      "url": "https://huyazy.net/api.php/provide/vod/",
+      "name": "豪华",
+      "url": "https://haohuazy.com/api.php/provide/vod/",
       "isAdult": false
     },
     {
@@ -96,6 +96,11 @@
       "name": "魔都",
       "url": "https://www.mdzyapi.com/api.php/provide/vod/",
       "isAdult": false
+    },
+    {
+      "name": "杏吧",
+      "url": "https://json.xingba222.com/api.php/provide/vod",
+      "isAdult": true
     },
     {
       "name": "辣椒",
